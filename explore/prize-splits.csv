@@ -1,0 +1,5 @@
+holders_A,holders_B,chance_each_line,pot_gbp,share_A_gbp,share_B_gbp
+1,4,1/56,100,100.0,25.0
+2,3,1/56,100,50.0,33.33
+3,2,1/56,100,33.33,50.0
+4,1,1/56,100,25.0,100.0
